@@ -19,7 +19,7 @@ class CSV
        //condição para cabeçalho dos dados
        $cabecalhoDados = $cabecalho ? fgetcsv($csv,0,$delimitador) : []; //  adquire a primeira linha (cabeçalho) e pula as linhas subsequentes
 
-       // Sobre fgetcsv() https://www.php.net/manual/pt_BR/function.fgetcsv.php
+       // Sobre fgetcsv() : https://www.php.net/manual/pt_BR/function.fgetcsv.php
        //tem como paramentro o [indicador] do arquivo, o [tamanho] dos registro e o [delimitador] e outros parametros opcionais que não são relevantes para o código
        // fegetcsv([indicador],[tamanho],[delimitador])
 
@@ -63,7 +63,7 @@ class CSV
     public static function criarArquivo($arquivo,$dados,$delimitador=","){
           //Abre o arquivo
           $csv = fopen($arquivo,"w");// abertura do arquivo no modo "w" = escrita, criando o arquivo caso não exista ou limpando seu conteúdo caso exista;
-          //Sobre fputcsv()
+          //Sobre fputcsv() : https://www.php.net/manual/en/function.fputcsv.php 
           //Funciona de maneira semelhante a fgetcsv()
           //Tem como parametro o [indicador] do arquivo, os [campos] que deseja inserir e o [delimitador], além de outros parametros menos relevantes para o contexto do código
           //fputcsv([indicador],[campos],delimitador) 
